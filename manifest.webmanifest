@@ -1,0 +1,9 @@
+{
+  "name": "FKP – Die Klub-App",
+  "short_name": "FKP-App",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f6fa",
+  "theme_color": "#092b52",
+  "lang": "de"
+}
